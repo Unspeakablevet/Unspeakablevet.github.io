@@ -385,7 +385,6 @@
         align-items: center;
         justify-content: space-between;
         gap: 20px;
-        border-top: 1px solid var(--line);
         color: #9caaba;
         font-size: 12px;
       }
@@ -943,7 +942,6 @@ body.portfolio-page .video-card small {
 
 body.portfolio-page .footer {
   min-height: 94px;
-  border-top-color: var(--portfolio-line);
   color: var(--portfolio-muted);
   font-size: 12px;
 }
