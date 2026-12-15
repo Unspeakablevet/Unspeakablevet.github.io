@@ -1,6 +1,8 @@
 const year = document.getElementById('year');
 if (year) {
-  year.textContent = String(new Date().getFullYear());
+  const currentYear = new Date().getFullYear();
+  year.textContent =
+    currentYear > 2026 ? `2026\u2013${currentYear}` : String(currentYear);
 }
 
 const menuButton = document.querySelector('.menu-toggle');
